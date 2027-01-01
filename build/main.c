@@ -4,7 +4,7 @@
 
 // This is main function
 int main(void) {
-    printf(HELLO_STR);
+    fprintf(stdout, HELLO_STR);
     printf(HELLO_STR);
     printf(HELLO_STR);
 
