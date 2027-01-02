@@ -8,5 +8,6 @@ int main(void) {
     printf(HELLO_STR);
     printf(HELLO_STR);
 
+    printf("hello\n");
     return 1;
 }
